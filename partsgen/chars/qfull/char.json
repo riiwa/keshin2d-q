@@ -1,0 +1,388 @@
+{
+ "_comment": "Q full-body (qfull). Design record for the local builder partsgen/chars/qfull/build_qfull.py, which segments q-fullbody.webp with OpenCV (no Codex image generation available) and writes models/qfull/model.json. Values here are the design source of truth; joint coordinates are measured from the source image by the builder and written back here after the build. Format 2 (Unlimited). Model coordinates: source 1600x1600, scale 3.6, TX -1362, TY +19 -> 3000x5800 canvas, face cx 1500, iris (1680, 836).",
+ "auto_calib": true,
+ "bodyPivot": 2360,
+ "bodyTurn3d": {
+  "asym": 0.14,
+  "edge": 0.72,
+  "r": 500,
+  "shY": 12
+ },
+ "bodyY": {
+  "breath": 18,
+  "d": 0.5,
+  "down": 135,
+  "f": 1.85,
+  "lrDip": 54,
+  "lrRef": 150,
+  "nodKick": 48,
+  "pitchScale": 20,
+  "shakeDip": 42,
+  "up": 82
+ },
+ "body_ymax": 5770,
+ "browAmp": 22,
+ "expr": {
+  "にやり": {
+   "browAngle": 0.35,
+   "browY": -0.15,
+   "cheek": 0.3,
+   "eyeMul": 0.62,
+   "eyeTilt": 0.35,
+   "mouth": {
+    "closed": 1
+   }
+  },
+  "困り": {
+   "browAngle": -1.2,
+   "browForm": -1.2,
+   "browShow": 0.4,
+   "browY": 0.2,
+   "cheek": 0.25,
+   "eyeTilt": -0.35,
+   "mouth": {
+    "wavy": 1
+   }
+  },
+  "怒り": {
+   "browAngle": 1,
+   "browY": -0.45,
+   "eyeTilt": 0.4,
+   "mouth": {
+    "pout": 1
+   }
+  },
+  "笑顔": {
+   "browAngle": -0.3,
+   "browForm": 0.25,
+   "browY": 0.25,
+   "cheek": 0.7,
+   "eyeMul": 0.45,
+   "eyeSmile": 1.0,
+   "mouth": {
+    "omega": 1
+   }
+  }
+ },
+ "format": 2,
+ "headSpring": {
+  "d": 0.9,
+  "f": 2.5
+ },
+ "hipLean": 0.28,
+ "hipStatic": 0.72,
+ "keyEyeCreaseSmooth": true,
+ "lashOver": 0,
+ "legCurve": 1.35,
+ "legIK": {
+  "L": {
+   "hip": [
+    1849,
+    3150
+   ],
+   "knee": [
+    1647,
+    3943
+   ],
+   "ankle": [
+    1666,
+    4861
+   ],
+   "bendDir": -1,
+   "thigh": "太もも左",
+   "shin": "ひざ下左"
+  },
+  "R": {
+   "hip": [
+    1295,
+    3150
+   ],
+   "knee": [
+    1338,
+    3961
+   ],
+   "ankle": [
+    1073,
+    4861
+   ],
+   "bendDir": 1,
+   "thigh": "太もも右",
+   "shin": "ひざ下右"
+  },
+  "kneeSquash": 0.55,
+  "outK": 0.45
+ },
+ "mouseRoll": 0.7,
+ "mouthShapes": {
+  "a": {
+   "lift": 0.28,
+   "open": 0.53,
+   "point": 0,
+   "round": 0.38,
+   "teeth": 0,
+   "top": 0.53,
+   "width": 0.88,
+   "y": -0.3
+  },
+  "e": {
+   "lift": 0.21,
+   "open": 0.39,
+   "point": 0,
+   "round": 0.46,
+   "teeth": 0,
+   "top": -0.06,
+   "width": 0.91,
+   "y": -0.32
+  },
+  "i": {
+   "lift": 0.55,
+   "open": 0.24,
+   "point": 0,
+   "round": 0.87,
+   "teeth": 1,
+   "top": 0.04,
+   "width": 0.87,
+   "y": 0
+  },
+  "o": {
+   "lift": 0.17,
+   "open": 0.6,
+   "point": 0,
+   "round": 1,
+   "teeth": 0,
+   "top": 0.19,
+   "width": 0.58,
+   "y": -0.55
+  },
+  "u": {
+   "lift": 0.45,
+   "open": 0.4,
+   "point": 0,
+   "round": 0.8,
+   "teeth": 0,
+   "top": 0.17,
+   "width": 0.45,
+   "y": 0.01
+  }
+ },
+ "params": {
+  "browShow": 0.55,
+  "mouthForm": -0.1,
+  "mouthWidth": 0.91
+ },
+ "physics": [
+  {
+   "attach": "body",
+   "c": 4.6,
+   "flareMul": 0.65,
+   "gain": 1.6,
+   "id": "skirt",
+   "k": 36,
+   "label": "スカート",
+   "layers": [
+    "スカート"
+   ],
+   "max": 0.34,
+   "pivot": [
+    0.5,
+    0.0
+   ],
+   "tip": 1.25,
+   "type": "skirt",
+   "vdown": 1.1
+  },
+  {
+   "attach": "body",
+   "bendPow": 1.55,
+   "c": 7.4,
+   "c2": 1.05,
+   "flow": 0.9,
+   "frame": {
+    "stand": false,
+    "surf": "side",
+    "z": -0.1,
+    "zx": 0.62
+   },
+   "gain": 1.05,
+   "grav": 0.22,
+   "id": "tail",
+   "k": 64,
+   "k2": 0.95,
+   "label": "しっぽ",
+   "layers": [
+    "しっぽ"
+   ],
+   "max": 0.24,
+   "pivot": [
+    0.5,
+    0.05
+   ],
+   "squash": 1.0,
+   "tip": 1.45,
+   "type": "sprout"
+  },
+  {
+   "c": 8,
+   "expr": {
+    "びっくり": 8,
+    "困り": -9,
+    "怒り": -5,
+    "笑顔": 4
+   },
+   "frame": {
+    "stand": false,
+    "surf": "side",
+    "z": 0.1,
+    "zx": 0.3
+   },
+   "gain": 1.0,
+   "grav": 0.12,
+   "id": "earL",
+   "k": 100,
+   "label": "猫耳（画面右）",
+   "layers": [
+    "猫耳L"
+   ],
+   "max": 0.2,
+   "pivot": [
+    0.5,
+    0.85
+   ],
+   "squash": 1.0,
+   "twitch": {
+    "every": [
+     5,
+     11
+    ],
+    "gap": 0.14,
+    "kick": -0.9,
+    "n": 2
+   },
+   "type": "sprout"
+  },
+  {
+   "c": 8,
+   "expr": {
+    "びっくり": -8,
+    "困り": 9,
+    "怒り": 5,
+    "笑顔": -4
+   },
+   "frame": {
+    "stand": false,
+    "surf": "side",
+    "z": 0.1,
+    "zx": 0.3
+   },
+   "gain": 1.0,
+   "grav": 0.12,
+   "id": "earR",
+   "k": 100,
+   "label": "猫耳（画面左）",
+   "layers": [
+    "猫耳R"
+   ],
+   "max": 0.2,
+   "pivot": [
+    0.5,
+    0.85
+   ],
+   "squash": 1.0,
+   "twitch": {
+    "every": [
+     6,
+     13
+    ],
+    "gap": 0.14,
+    "kick": 0.9,
+    "n": 2
+   },
+   "type": "sprout"
+  },
+  {
+   "at": [
+    1986,
+    1387
+   ],
+   "attach": "body",
+   "c": 13.5,
+   "c2": 0.85,
+   "gain": 0.35,
+   "grav": 0.15,
+   "id": "armL",
+   "inMax": 0.022,
+   "k": 75,
+   "k2": 0.9,
+   "label": "腕（画面右）",
+   "layers": [
+    "上腕左"
+   ],
+   "liftY": 0.25,
+   "max": 0.048,
+   "tip": 1.2,
+   "turn": 0.6,
+   "type": "arm"
+  },
+  {
+   "at": [
+    942,
+    1387
+   ],
+   "attach": "body",
+   "c": 13.5,
+   "c2": 0.85,
+   "gain": 0.35,
+   "grav": 0.15,
+   "id": "armR",
+   "inMax": 0.022,
+   "k": 75,
+   "k2": 0.9,
+   "label": "腕（画面左）",
+   "layers": [
+    "上腕右"
+   ],
+   "liftY": 0.25,
+   "max": 0.048,
+   "tip": 1.2,
+   "turn": 0.6,
+   "type": "arm"
+  }
+ ],
+ "scale": 3.6,
+ "size": [
+  3000,
+  5800
+ ],
+ "src": "q-fullbody.webp",
+ "talkDemo": "Halo! Aku Q, asisten AI Muse. Senang bertemu denganmu!",
+ "tune": {
+  "bodyMove": 1,
+  "bodyTurn": 1,
+  "browBounce": 1,
+  "depth": 0.85,
+  "downMax": 28,
+  "exprLive": 1,
+  "eyeFit": 1,
+  "faceDown": 1,
+  "faceFit": 1,
+  "fluff": 1,
+  "headTilt": 1,
+  "lash": 1,
+  "legSway": 1,
+  "link": 1,
+  "mouthFit": 1,
+  "rollMax": 25,
+  "solid": 1,
+  "strand": 1,
+  "sway": 1.8,
+  "turn": 1.0,
+  "upMax": 16,
+  "yawMax": 20
+ },
+ "tx": -1362,
+ "ty": 19,
+ "view": {
+  "cy": 830,
+  "zoom": 0.85
+ }
+}

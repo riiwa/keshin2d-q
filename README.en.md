@@ -83,6 +83,33 @@ The window that opened (the black console) is a small local server. To stop it, 
 - Settings, prompts and the original picture: `partsgen/chars/akuma/` (an example of a full-body character with drawn-in legs, and of `auto_calib`)
 - The akuma artwork is also Kakko's work, under the same terms as the usagi artwork (separate from the MIT License of the code; [License](#license)).
 
+## Q models (q and qfull)
+
+This repository also ships two models of the character Q, a kawaii catgirl with black hair, cat ears and a tail, and golden eyes. They are not part of the upstream Keshin2D Unlimited release; they were built in this fork.
+
+**q** — a bust (upper-body) model, 35 layers. It was built from Q's default avatar picture.
+
+- Model: `models/q/`
+- Settings (`char.json`) and the builder script: `partsgen/chars/q/`
+
+**qfull** — a full-body model, 45 layers. It was built from a full-body picture of Q (black lace top, black skirt, thigh-high stockings, boots). The legs are split at the hip and knee with `legIK`, and the skirt, tail and arms swing with the physics presets.
+
+- Model: `models/qfull/`
+- Settings (`char.json`) and the builder script: `partsgen/chars/qfull/`
+
+### How to run them
+
+```sh
+python3 tools/serve.py --model q
+python3 tools/serve.py --model qfull
+```
+
+Then open `http://127.0.0.1:8770/index.html?model=q` (or `?model=qfull`) in a browser. The model selector at the top of the panel also switches between `usagi`, `akuma`, `q` and `qfull`.
+
+### How they were built
+
+Unlike the bundled models, `q` and `qfull` were not made with the Codex image generator and `pipeline.py`. Both were segmented from a single source picture with local tools (Python/OpenCV) by the builder scripts `partsgen/chars/q/build_q.py` and `partsgen/chars/qfull/build_qfull.py` (run them with the virtual-environment Python; they write `models/q/` and `models/qfull/`). The eyes use the same approach as the bust model's sleepy-eye fix: the lid lines are opened, the sclera is rebuilt inside the eye opening only, and the iris is sized to the measured real iris. Layer alpha is kept clean (no inpaint bleed, no alpha floor) so layer bounding boxes do not show as white rectangles.
+
 ## Controls
 
 The panel on the left has three levels. For everyday use you only need the top one.

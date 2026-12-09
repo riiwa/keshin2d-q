@@ -82,6 +82,27 @@ Keshin2D Unlimited は、ろてじんさんの [Keshin2D](https://github.com/rot
 - 設定・指示文・元の絵: `partsgen/chars/akuma/`（脚を描き足した全身のキャラ・自動の合わせの手本）
 - あくまの絵も Kakko の作品で、利用条件は、うさぎの絵と同じです（プログラムの MIT とは別。[ライセンス](#ライセンス)）。
 
+## Q models (q and qfull) — in English
+
+This repository also ships two models of the character Q, a kawaii catgirl with black hair, cat ears and a tail, and golden eyes. They are not part of the upstream Keshin2D Unlimited release; they were built in this fork.
+
+**q** — a bust (upper-body) model, 35 layers, built from Q's default avatar picture. Model: `models/q/`. Settings (`char.json`) and the builder script: `partsgen/chars/q/`.
+
+**qfull** — a full-body model, 45 layers, built from a full-body picture of Q (black lace top, black skirt, thigh-high stockings, boots). The legs are split at the hip and knee with `legIK`, and the skirt, tail and arms swing with the physics presets. Model: `models/qfull/`. Settings (`char.json`) and the builder script: `partsgen/chars/qfull/`.
+
+How to run them:
+
+```sh
+python3 tools/serve.py --model q
+python3 tools/serve.py --model qfull
+```
+
+Then open `http://127.0.0.1:8770/index.html?model=q` (or `?model=qfull`) in a browser. The model selector at the top of the panel also switches between `usagi`, `akuma`, `q` and `qfull`.
+
+How they were built: unlike the bundled models, `q` and `qfull` were not made with the Codex image generator and `pipeline.py`. Both were segmented from a single source picture with local tools (Python/OpenCV) by the builder scripts `partsgen/chars/q/build_q.py` and `partsgen/chars/qfull/build_qfull.py` (run them with the virtual-environment Python; they write `models/q/` and `models/qfull/`). The eyes use the same approach as the bust model's sleepy-eye fix: the lid lines are opened, the sclera is rebuilt inside the eye opening only, and the iris is sized to the measured real iris. Layer alpha is kept clean (no inpaint bleed, no alpha floor) so layer bounding boxes do not show as white rectangles.
+
+The full English guide, including this section, is in [README.en.md](README.en.md).
+
 ## 画面の操作
 
 左のパネルは、上から 3 つに分かれています。ふだん使うのは、いちばん上だけです。
