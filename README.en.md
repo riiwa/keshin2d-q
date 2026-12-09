@@ -252,3 +252,22 @@ The bundled usagi and akuma (the artwork and the models built from it) may be us
 If you upload videos or screenshots showing the two characters to YouTube, X or elsewhere, you must credit "Keshin2D-Unlimited". A link to the GitHub repository (https://github.com/sa2kiryo/Keshin2D-Unlimited ) would be appreciated.
 
 A character you build from your own picture is yours (subject to the rights in your source picture and the terms of the image generator you used).
+
+## Q model (included in this repo)
+
+This repo includes a third model, **q** — a bust-style avatar of Q, a kawaii catgirl
+(black hair, cat ears, golden eyes), built from a single portrait with
+`partsgen/chars/q/build_q.py` (Python/OpenCV segmentation; see that folder).
+
+Run it:
+
+```
+python3 tools/serve.py --model q
+```
+
+then open http://127.0.0.1:8770/index.html?model=q — it follows the mouse,
+blinks, changes expressions, and lip-syncs with the microphone. Use
+`?model=q&ui=0&bg=transparent` for a clean OBS browser source.
+
+Credit: based on Keshin2D-Unlimited by sa2kiryo (MIT), itself based on
+rotejin/Keshin2D. The `q` character art is the owner's own avatar.
