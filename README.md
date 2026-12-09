@@ -1,5 +1,9 @@
 # Keshin2D Unlimited
 
+> ⚠️ **WORK IN PROGRESS — UNFINISHED**
+>
+> This repo is still a work in progress, especially the `qfull` full-body model (v1). Known defects: yaw ±30 slices the face into horizontal bands with white gaps; white layer lines at the front (hair, forehead, jaw, neck, chest); blink and smile don't animate yet; mouth open doesn't work (it renders misplaced under the chin); the default view is bust framing, not full-body. The bust `q` model is in better shape but is also still being refined. Expect rough edges until the face rig is fixed.
+
 <p align="center"><strong>日本語</strong> | <a href="README.en.md">English</a></p>
 
 <p align="center"><strong>キャラクターの絵を、ブラウザで動かす 2D アバターです。絵 1 枚から、自分のキャラクターのモデルも作れます。</strong></p>

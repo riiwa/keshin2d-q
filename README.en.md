@@ -1,5 +1,9 @@
 # Keshin2D Unlimited
 
+> ⚠️ **WORK IN PROGRESS — UNFINISHED**
+>
+> This repo is still a work in progress, especially the `qfull` full-body model (v1). Known defects: yaw ±30 slices the face into horizontal bands with white gaps; white layer lines at the front (hair, forehead, jaw, neck, chest); blink and smile don't animate yet; mouth open doesn't work (it renders misplaced under the chin); the default view is bust framing, not full-body. The bust `q` model is in better shape but is also still being refined. Expect rough edges until the face rig is fixed.
+
 <p align="center"><a href="README.md">日本語</a> | <strong>English</strong></p>
 
 <p align="center"><strong>A 2D avatar that runs in your browser, with tools to build your own model from one character picture.</strong></p>
